@@ -1,5 +1,5 @@
 # Game Map
-
+[Room Descriptions](https://github.com/Laschion/Escape-/wiki/Room-Descriptions)
 ## First Floor
 
 ||||||
