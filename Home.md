@@ -4,6 +4,13 @@
 ### Story and objective 
 The main character is the player, who has been kidnapped. The game starts with the player waking up in a room with the door slightly ajar. The objective of the game is to escape the house. However, the kidnapper and his Henchman are scattered throughout the house and the player has to avoid them. 
 ## Wiki Directory
+[Inventory](https://github.com/Laschion/Escape-/wiki/Inventory)
+
+[Combat](
+
+[Game Map](
+
+[Room Descriptions](
 
 
 
