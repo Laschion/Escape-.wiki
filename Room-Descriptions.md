@@ -1,4 +1,5 @@
 # _**Room Descriptions**_
+link to [Game Map](https://github.com/Laschion/Escape-/wiki/Game-Map)
 ## **Floor 1**
 ### 1A
 blah blah blah
