@@ -1,4 +1,4 @@
-**_Combat_**
+# **_Combat_**
 
 Use random.util to decide what event happens based on the number given 0-10. Each battle that you take place in will assign a value to each weapon that you are carrying. Ex: a sword against a bunny will definitely have a value of 10 as you can instakill as in the table below, however that sword against a rock troll of something may only have a value of 6. Just because a weapon has a value of 10, however, does in no way guarantee an instant kill it simply grants the chance to. A weapon with 10 value has a 2 in 10 chance to instakill while the weapon with a value of 6 has a 2 in 6 chance to simply minorly nick the opponent
 
