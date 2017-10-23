@@ -1,6 +1,6 @@
 # Game Map
-[Room Descriptions](https://github.com/Laschion/Escape-/wiki/Room-Descriptions)
-## First Floor
+
+## [First Floor](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#floor-1)
 
 ||||||
 |-|-|-|-|-|
@@ -10,7 +10,7 @@
 |1P|1Q|1R|1S|1T|
 |1U|1V|1W|1X|1Y|
 
-## Second Floor
+## [Second Floor](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#floor-2)
 
 ||||||
 |-|-|-|-|-|
@@ -20,7 +20,7 @@
 |2P|2Q|2R|2S|2T|
 |2U|2V|2W|2X|2Y|
 
-## Third Floor
+## [Third Floor](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#floor-3)
 
 ||||||
 |-|-|-|-|-|
@@ -30,7 +30,7 @@
 |3P|3Q|3R|3S|3T|
 |3U|3V|3W|3X|3Y|
 
-## Fourth Floor
+## [Fourth Floor](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#fourth-floor)
 
 ||||
 |-|-|-|
