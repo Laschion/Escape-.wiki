@@ -6,11 +6,11 @@ The main character is the player, who has been kidnapped. The game starts with t
 ## Wiki Directory
 [Inventory](https://github.com/Laschion/Escape-/wiki/Inventory)
 
-[Combat](
+[Combat](https://github.com/Laschion/Escape-/wiki/Combat)
 
-[Game Map](
+[Game Map](https://github.com/Laschion/Escape-/wiki/Game-Map)
 
-[Room Descriptions](
+[Room Descriptions](https://github.com/Laschion/Escape-/wiki/Room-Descriptions)
 
 
 
