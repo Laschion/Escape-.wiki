@@ -2,60 +2,43 @@
 link to [Game Map](https://github.com/Laschion/Escape-/wiki/Game-Map)
 ## **Floor 1**
 ### 1A
-blah blah blah
+Cannot enter this room, it acts a placeholder or a wall. (henceforth just referred to as wall)
 ### 1B
-more stuff
+There is nothing in this room except for a useless painting on the wall
 ### 1C
-
+Main exit door. If the player reaches and opens this, they have escaped. Door is guarded by one burly looking guard (ensures player does some combat)
 ### 1D
-
+Dining area. There is a lot of food on the table. The player has the option to take and eat the food for funny responses
 ### 1E
-
+The Kitchen. There is pasta boiling on the stove, and there are knives laid out here. The		 player has the option to take a knife and store it in his/her inventory.
 ### 1F
-
+ Living room. There is a self playing piano (playing creepy music) and a bag lying on a table.		 The player can pick up the bag and store it in his/her inventory. The player can also put things		 in the bag. The bag already contains a candy bar
 ### 1G
-
+Living room continued. The player can hear the creepy music from the other music. There		 isn’t anything important in here.
 ### 1H
-
+Bathroom. This room contains a sink, shower, and toilet. There is a blood stained knife on the floor which is available for the player to use
 ### 1I
-
+ Hallway: There are paintings along the hallway
 ### 1J
-
+Hallway
 ### 1K
-
+Hallway
 ### 1L
-
+Hallway
 ### 1M
-
+Just a room. There is a henchman in here who the player can fight against.
 ### 1N
-
+Guest room. There is a corpse lying on the bed. The player can’t do anything in this room
 ### 1O
-
+Guest room continued. There are some dressers, and the player can open the drawers.		 There are letters in there written by the kidnapper.
 ### 1P
-
-### 1Q
-
-### 1R
-
-### 1S
-
-### 1T
-
-### 1U
-
-### 1V
-
-### 1W
-
-### 1X
-
-### 1Y
+Stairs leading up to [2P](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#2p)
 
 ## Floor 2
 ### 2A
-blah blah blah
+Henchman inside here.
 ### 2B
-more stuff
+
 ### 2C
 
 ### 2D
@@ -83,24 +66,6 @@ more stuff
 ### 2O
 
 ### 2P
-
-### 2Q
-
-### 2R
-
-### 2S
-
-### 2T
-
-### 2U
-
-### 2V
-
-### 2W
-
-### 2X
-
-### 2Y
 
 ## Floor 3
 
@@ -136,24 +101,6 @@ more stuff
 
 ### 3P
 
-### 3Q
-
-### 3R
-
-### 3S
-
-### 3T
-
-### 3U
-
-### 3V
-
-### 3W
-
-### 3X
-
-### 3Y
-
 ## Fourth Floor
 
 ### 4A
@@ -163,11 +110,11 @@ more stuff
 ### 4C
 
 ### 4D
-
+The room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies
 ### 4E
 
 ### 4F
-
+An open window. If the player goes down without rope they die (rope is still a tentative idea until		 we figure out how to use one in code)
 ### 4G
 
 ### 4H
