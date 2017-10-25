@@ -66,7 +66,7 @@ Henchman inside here.
 ### 2O
 
 ### 2P
-
+Stairs leading down towards [1P](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#1p)
 ## Floor 3
 
 ### 3A
