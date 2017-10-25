@@ -38,65 +38,66 @@ Stairs leading up to [2P](https://github.com/Laschion/Escape-/wiki/Room-Descript
 ### 2A
 Henchman inside here.
 ### 2B
-
+ Bedroom. There is a sword hanging on the wall in here. The player can pick up the sword and put it in the  inventory
 ### 2C
-
+Another Bedroom. the player can lie down in the bed
 ### 2D
-
+wall
 ### 2E
-
+Bathroom. The faucet to the jacuzzi is running and it is overflowing. The player can sit in the jacuzzi but this does nothing
 ### 2F
-
+Game room. There is a pool table and in the room there are some water bottles. The player	can drink the water (doesn’t improve the player’s energy) but instead has the narrator thank the player
 ### 2G
-
+Game room continued. There is a ping-pong table, and a gun lying under the table however this will not be told to the player, the player has to find this by chance by wanting to look under the table
 ### 2H
-
+Bathroom: There are pills on the sink for you to take. These pills give you extra health
 ### 2I
-
+ Another guest room. There is a nice dog in here the player can pet :)
 ### 2J
-
+wall
 ### 2K
-
+Staircase to 3K
 ### 2L
-
+Storage room. There is an ax in there that you can use.
 ### 2M
-
+ Bedroom. There is a mean cat in here. The cat attacks you
 ### 2N
-
+ Library. There are a lot of shelves filled with books.the bookshelf,  You can read a book if you wish.
 ### 2O
-
+wall
 ### 2P
 Stairs leading down towards [1P](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#1p)
 ## Floor 3
 
 ### 3A
-blah blah blah
+There is another prisoner handcuffed to a bed here that tells you “be careful, there are people trying to get you.
 ### 3B
-more stuff
+There is a conservatory here, filled with plants
 ### 3C
-
+Screening room/theater, the player can watch a movie in here(well give a link to a youtube movie or something).
 ### 3D
-
+Stairs that lead up to the 4th floor
 ### 3E
-
+ Ball room it is eerily empty 
 ### 3F
-
+ Ballroom: There is a piano in here playing soothing music. There is a painting of a group of dogs playing cards
 ### 3G
-
+Ballroom: Empty space
 ### 3H
-
+Bedroom: There is a sledgehammer that you can use. You have to sacrifice a weapon that you already have to get the sledgehammer. the story behind this that that there is a safe inside of the room and the only way to get into it is to pry it open with a bladed weapon however this breaks the weapon in the process
 ### 3I
-
+Bathroom: There is another prisoner there. He needs help or he will die. You can give him your pills if you want.
 ### 3J
-
+An art gallery: Paintings of creepy families from the 1800s. There is a knife that is stabbed		 into one of the paintings. The player can take the knife
 ### 3K
-
+The stairs from 2K
 ### 3L
+ A gym. There is a woman running on a treadmill and a guy lifting weights. The player has to		 fight them 
 
 ### 3M
-
+Laundry room. The washer is running. The player can open the lid of the washing machine. Inside the washing machine are blood-stained clothes
 ### 3N
-
+Balcony. If the player jumps from the balcony they die
 ### 3O
 
 ### 3P
@@ -106,11 +107,11 @@ more stuff
 ### 4A
 
 ### 4B
-
+The room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies
 ### 4C
 
 ### 4D
-The room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies
+
 ### 4E
 
 ### 4F
