@@ -99,7 +99,7 @@ Laundry room. The washer is running. The player can open the lid of the washing 
 ### 3N
 Balcony. If the player jumps from the balcony they die
 ### 3O
-
+Room Player Starts in
 ### 3P
 
 ## Fourth Floor
