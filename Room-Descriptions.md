@@ -99,26 +99,33 @@ Laundry room. The washer is running. The player can open the lid of the washing 
 ### 3N
 Balcony. If the player jumps from the balcony they die
 ### 3O
-Room Player Starts in
-### 3P
+Room where player wakes up in: You wake up in a dark and eerie room. The door is cracked open, and a small sliver of light passes through. You realize that you’ve been kidnapped and that you have to escape
 
+### 3P
+Closet. There is a backpack in here the player can pick up
 ## Fourth Floor
 
 ### 4A
+Bedroom. The player can’t do anything here
 
 ### 4B
-The room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies
+Room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies. If the player kills the kidnapper, he or she gets a rope and can use it		 to escape
+
 ### 4C
 Stairs to 3d
 ### 4D
+Walk in closet. There is a skeleton inside it and the room smells really bad
 
 ### 4E
-
+Bathroom 
 ### 4F
 An open window. If the player goes down without rope they die (rope is still a tentative idea until		 we figure out how to use one in code)
 ### 4G
+Cannot enter this room, it acts a placeholder or a wall (henceforth just referred to as wall).
 
 ### 4H
+Another screening room. There is a horror movie playing in here
 
 ### 4I
+ Sitting area. There is a brown paper bag on a table. There is a fresh turkey sandwich inside the		 bag. The player can eat the sandwich
 
