@@ -16,9 +16,9 @@ Living room. There is a self playing piano playing creepy music and a bag lying 
 ### 1G
 Living room continued. You can hear the eerie music from the other room. 
 ### 1H
-Bathroom. This room contains a sink, shower, and toilet. There is a blood stained knife on the floor which is available for the player to use
+You're in a bathroom, but watch your step! There is a blood stained knife on the floor. 
 ### 1I
- Hallway: There are paintings along the hallway
+Hallway: There are paintings of old people along the hallway
 ### 1J
 Hallway
 ### 1K
@@ -26,13 +26,13 @@ Hallway
 ### 1L
 Hallway
 ### 1M
-Just a room. There is a henchman in here who the player can fight against.
+WATCH OUT! There is a henchman in this room.
 ### 1N
-Guest room. There is a corpse lying on the bed. The player can’t do anything in this room
+Here is the guest room. There is a corpse lying on the bed and it smells REALLY GROSS. You should run away before you suffocate.
 ### 1O
-Guest room continued. There are some dressers, and the player can open the drawers.		 There are letters in there written by the kidnapper.
+Guest room continued. There are some dressers. 
 ### 1P
-Stairs leading up to [2P](https://github.com/Laschion/Escape-/wiki/Room-Descriptions#2p)
+Stairs leading up to [2P]
 
 ## Floor 2
 ### 2A
