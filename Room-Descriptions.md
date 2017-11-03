@@ -32,19 +32,19 @@ Here is the guest room. There is a corpse lying on the bed and it smells REALLY 
 ### 1O
 Guest room continued. There are some dressers. 
 ### 1P
-Stairs leading up to [2P]
+Stairs. 
 
 ## Floor 2
 ### 2A
-Henchman inside here.
+Quick! There is a Hench woman in here, kill her before she kills YOU!
 ### 2B
- Bedroom. There is a sword hanging on the wall in here. The player can pick up the sword and put it in the  inventory
+You're in a dark bedroom, but there is a shiny sword hanging on the wall in here.
 ### 2C
-Another Bedroom. the player can lie down in the bed
+A cozy bedroom filled with fluffy pillows. There's juice on the bedside table. 
 ### 2D
-wall
+You can't get in here!
 ### 2E
-Bathroom. The faucet to the jacuzzi is running and it is overflowing. The player can sit in the jacuzzi but this does nothing
+You're in another bathroom. The faucet to the Jacuzzi is running and it's overflowing. 
 ### 2F
 Game room. There is a pool table and in the room there are some water bottles. The player	can drink the water (doesn’t improve the player’s energy) but instead has the narrator thank the player
 ### 2G
