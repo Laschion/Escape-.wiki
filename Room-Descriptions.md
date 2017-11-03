@@ -2,19 +2,19 @@
 link to [Game Map](https://github.com/Laschion/Escape-/wiki/Game-Map)
 ## **Floor 1**
 ### 1A
-Cannot enter this room, it acts a placeholder or a wall. (henceforth just referred to as wall)
+You can't enter this room! 
 ### 1B
-There is nothing in this room except for a useless painting on the wall
+There is nothing in this room except for a useless painting on the wall. 
 ### 1C
-Main exit door. If the player reaches and opens this, they have escaped. Door is guarded by one burly looking guard (ensures player does some combat)
+You're in a foyer, and you can see the door that will take you outside. But beware! The door is guarded by one burly looking guard and you must fight him. 
 ### 1D
-Dining area. There is a lot of food on the table. The player has the option to take and eat the food for funny responses
+You're in a dining area. There is a lot of food on the table
 ### 1E
-The Kitchen. There is pasta boiling on the stove, and there are knives laid out here. The		 player has the option to take a knife and store it in his/her inventory.
+You're in a kitchen. There is pasta boiling on the stove, and knives laid out on the counter top. 
 ### 1F
- Living room. There is a self playing piano (playing creepy music) and a bag lying on a table.		 The player can pick up the bag and store it in his/her inventory. The player can also put things		 in the bag. The bag already contains a candy bar
+Living room. There is a self playing piano playing creepy music and a bag lying on a table. 
 ### 1G
-Living room continued. The player can hear the creepy music from the other music. There		 isn’t anything important in here.
+Living room continued. You can hear the eerie music from the other room. 
 ### 1H
 Bathroom. This room contains a sink, shower, and toilet. There is a blood stained knife on the floor which is available for the player to use
 ### 1I
