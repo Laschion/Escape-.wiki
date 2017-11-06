@@ -84,11 +84,11 @@ Ballroom: There is a piano in here playing soothing music and a painting of a gr
 ### 3G
 Ballroom: Empty space
 ### 3H
-Bedroom: There is a sledgehammer that you can use. You have to sacrifice a weapon that you already have to get the sledgehammer. the story behind this that that there is a safe inside of the room and the only way to get into it is to pry it open with a bladed weapon however this breaks the weapon in the process
+Bedroom: There is a sledgehammer, but you have to sacrifice a weapon that you already have to get it. There is a safe inside of the room and the only way to get into it is to pry it open with a bladed weapon..but..this breaks the weapon in the process
 ### 3I
-Bathroom: There is another prisoner there. He needs help or he will die. You can give him your pills if you want.
-### 3J
-An art gallery: Paintings of creepy families from the 1800s. There is a knife that is stabbed		 into one of the paintings. 
+Bathroom: There is another prisoner there. He needs help or he will die. He's asking for purple pills.
+### 3J 
+An art gallery: Paintings of creepy families from the 1800s. There is a knife that is stabbed into one of the paintings. 
 ### 3K
 The stairs from 2K
 ### 3L
