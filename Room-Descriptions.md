@@ -92,40 +92,39 @@ An art gallery: Paintings of creepy families from the 1800s. There is a knife th
 ### 3K
 The stairs from 2K
 ### 3L
- A gym. There is a woman running on a treadmill and a guy lifting weights. The player has to		 fight them 
-
+You're in a gym. There is a woman running on a treadmill and a guy lifting weights. They glance over at you and charge towards you! You better fight them if you want to survive.
 ### 3M
-Laundry room. The washer is running. The player can open the lid of the washing machine. Inside the washing machine are blood-stained clothes
+You're in a laundry room. The washer is running. You can open the lid...if you dare
 ### 3N
-Balcony. If the player jumps from the balcony they die
+Balcony. Don't jump unless you want to die!
 ### 3O
-Room where player wakes up in: You wake up in a dark and eerie room. The door is cracked open, and a small sliver of light passes through. You realize that you’ve been kidnapped and that you have to escape
+You wake up in a dark and eerie room. The door is cracked open, and a small sliver of light passes through. You realize that you’ve been kidnapped and that you have to escape
 
 ### 3P
-Closet. There is a backpack in here the player can pick up
+There's a closet in here. On the top shelf, there is a backpack 
+
 ## Fourth Floor
 
 ### 4A
 Bedroom. The player can’t do anything here
 
 ### 4B
-Room where the kidnapper is. Once the player reaches this room, they must fight and kill the kidnapper. The room will be locked during fight so the player can’t escape once entered until the		 boss is dead or the player dies. If the player kills the kidnapper, he or she gets a rope and can use it		 to escape
-
+WARNING. You are now in the room where the kidnapper is. The door just got locked so you're trapped. You can't get out until you kill the kidnapper...or until you die.
 ### 4C
-Stairs to 3d
+Stairs leading downstairs
 ### 4D
-Walk in closet. There is a skeleton inside it and the room smells really bad
+Here's a Walk in closet. There is a skeleton inside it and the room smells really bad!
 
 ### 4E
 Bathroom 
 ### 4F
-An open window. If the player goes down without rope they die (rope is still a tentative idea until		 we figure out how to use one in code)
+An open window. Watch out though, the landing will not be fun!
 ### 4G
-Cannot enter this room, it acts a placeholder or a wall (henceforth just referred to as wall).
+You can't enter here!
 
 ### 4H
 Another screening room. There is a horror movie playing in here
 
 ### 4I
- Sitting area. There is a brown paper bag on a table. There is a fresh turkey sandwich inside the		 bag. The player can eat the sandwich
+Sitting area. There is a brown paper bag on a table
 
