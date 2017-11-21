@@ -12,6 +12,8 @@ The main character is the player, who has been kidnapped. The game starts with t
 
 [Room Descriptions](https://github.com/Laschion/Escape-/wiki/Room-Descriptions)
 
+[Commands](https://github.com/Laschion/Escape-/wiki/Commands)
+
 
 
 
