@@ -1,4 +1,4 @@
-###Command list###
+##Command list
 
 east: goes east(right)
 west: goes west(left)
